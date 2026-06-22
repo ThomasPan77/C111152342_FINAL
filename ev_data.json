@@ -1,0 +1,2261 @@
+[
+    {
+        "station_id": "EV-KCG-7311",
+        "station_name": "三民區TAIL特爾電力超級充電站（站點1）",
+        "district": "三民區",
+        "operator": "TAIL特爾電力",
+        "total_piles": 17,
+        "available_piles": 13,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-8491",
+        "station_name": "三民區TAIL特爾電力超級充電站（站點2）",
+        "district": "三民區",
+        "operator": "TAIL特爾電力",
+        "total_piles": 5,
+        "available_piles": 3,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-7457",
+        "station_name": "三民區iCharging超級充電站（站點3）",
+        "district": "三民區",
+        "operator": "iCharging",
+        "total_piles": 11,
+        "available_piles": 1,
+        "charging_fee": "每度電 7.5 元"
+    },
+    {
+        "station_id": "EV-KCG-4860",
+        "station_name": "三民區TAIL特爾電力超級充電站（站點4）",
+        "district": "三民區",
+        "operator": "TAIL特爾電力",
+        "total_piles": 16,
+        "available_piles": 2,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-4480",
+        "station_name": "三民區TAIL特爾電力超級充電站（站點5）",
+        "district": "三民區",
+        "operator": "TAIL特爾電力",
+        "total_piles": 9,
+        "available_piles": 3,
+        "charging_fee": "每度電 7.5 元"
+    },
+    {
+        "station_id": "EV-KCG-4129",
+        "station_name": "三民區EVOASIS超級充電站（站點6）",
+        "district": "三民區",
+        "operator": "EVOASIS",
+        "total_piles": 12,
+        "available_piles": 10,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-6166",
+        "station_name": "三民區TAIL特爾電力超級充電站（站點7）",
+        "district": "三民區",
+        "operator": "TAIL特爾電力",
+        "total_piles": 9,
+        "available_piles": 3,
+        "charging_fee": "每度電 9.0 元"
+    },
+    {
+        "station_id": "EV-KCG-9737",
+        "station_name": "三民區EVOASIS超級充電站（站點8）",
+        "district": "三民區",
+        "operator": "EVOASIS",
+        "total_piles": 21,
+        "available_piles": 4,
+        "charging_fee": "每度電 9.0 元"
+    },
+    {
+        "station_id": "EV-KCG-1678",
+        "station_name": "三民區EValue超級充電站（站點9）",
+        "district": "三民區",
+        "operator": "EValue",
+        "total_piles": 13,
+        "available_piles": 2,
+        "charging_fee": "每度電 9.0 元"
+    },
+    {
+        "station_id": "EV-KCG-7423",
+        "station_name": "三民區TAIL特爾電力超級充電站（站點10）",
+        "district": "三民區",
+        "operator": "TAIL特爾電力",
+        "total_piles": 22,
+        "available_piles": 1,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-2874",
+        "station_name": "三民區EVOASIS超級充電站（站點11）",
+        "district": "三民區",
+        "operator": "EVOASIS",
+        "total_piles": 11,
+        "available_piles": 8,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-8932",
+        "station_name": "三民區TAIL特爾電力超級充電站（站點12）",
+        "district": "三民區",
+        "operator": "TAIL特爾電力",
+        "total_piles": 18,
+        "available_piles": 13,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-4528",
+        "station_name": "三民區EValue超級充電站（站點13）",
+        "district": "三民區",
+        "operator": "EValue",
+        "total_piles": 6,
+        "available_piles": 0,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-7657",
+        "station_name": "三民區iCharging超級充電站（站點14）",
+        "district": "三民區",
+        "operator": "iCharging",
+        "total_piles": 14,
+        "available_piles": 6,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-4358",
+        "station_name": "三民區EValue超級充電站（站點15）",
+        "district": "三民區",
+        "operator": "EValue",
+        "total_piles": 17,
+        "available_piles": 7,
+        "charging_fee": "每度電 9.0 元"
+    },
+    {
+        "station_id": "EV-KCG-7291",
+        "station_name": "三民區iCharging超級充電站（站點16）",
+        "district": "三民區",
+        "operator": "iCharging",
+        "total_piles": 18,
+        "available_piles": 18,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-1075",
+        "station_name": "三民區iCharging超級充電站（站點17）",
+        "district": "三民區",
+        "operator": "iCharging",
+        "total_piles": 16,
+        "available_piles": 9,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-5715",
+        "station_name": "三民區EValue超級充電站（站點18）",
+        "district": "三民區",
+        "operator": "EValue",
+        "total_piles": 22,
+        "available_piles": 13,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-6669",
+        "station_name": "三民區TAIL特爾電力超級充電站（站點19）",
+        "district": "三民區",
+        "operator": "TAIL特爾電力",
+        "total_piles": 22,
+        "available_piles": 17,
+        "charging_fee": "每度電 9.0 元"
+    },
+    {
+        "station_id": "EV-KCG-6573",
+        "station_name": "三民區TAIL特爾電力超級充電站（站點20）",
+        "district": "三民區",
+        "operator": "TAIL特爾電力",
+        "total_piles": 19,
+        "available_piles": 1,
+        "charging_fee": "每度電 9.0 元"
+    },
+    {
+        "station_id": "EV-KCG-8065",
+        "station_name": "三民區EVOASIS超級充電站（站點21）",
+        "district": "三民區",
+        "operator": "EVOASIS",
+        "total_piles": 9,
+        "available_piles": 0,
+        "charging_fee": "每度電 9.0 元"
+    },
+    {
+        "station_id": "EV-KCG-5717",
+        "station_name": "三民區U-POWER超級充電站（站點22）",
+        "district": "三民區",
+        "operator": "U-POWER",
+        "total_piles": 5,
+        "available_piles": 4,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-4870",
+        "station_name": "三民區iCharging超級充電站（站點23）",
+        "district": "三民區",
+        "operator": "iCharging",
+        "total_piles": 15,
+        "available_piles": 3,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-1350",
+        "station_name": "三民區iCharging超級充電站（站點24）",
+        "district": "三民區",
+        "operator": "iCharging",
+        "total_piles": 12,
+        "available_piles": 8,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-4148",
+        "station_name": "三民區U-POWER超級充電站（站點25）",
+        "district": "三民區",
+        "operator": "U-POWER",
+        "total_piles": 23,
+        "available_piles": 21,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-8450",
+        "station_name": "左營區U-POWER超級充電站（站點1）",
+        "district": "左營區",
+        "operator": "U-POWER",
+        "total_piles": 16,
+        "available_piles": 14,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-8489",
+        "station_name": "左營區U-POWER超級充電站（站點2）",
+        "district": "左營區",
+        "operator": "U-POWER",
+        "total_piles": 18,
+        "available_piles": 7,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-8407",
+        "station_name": "左營區EValue超級充電站（站點3）",
+        "district": "左營區",
+        "operator": "EValue",
+        "total_piles": 17,
+        "available_piles": 12,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-9124",
+        "station_name": "左營區U-POWER超級充電站（站點4）",
+        "district": "左營區",
+        "operator": "U-POWER",
+        "total_piles": 22,
+        "available_piles": 14,
+        "charging_fee": "每度電 7.5 元"
+    },
+    {
+        "station_id": "EV-KCG-1050",
+        "station_name": "左營區EVOASIS超級充電站（站點5）",
+        "district": "左營區",
+        "operator": "EVOASIS",
+        "total_piles": 18,
+        "available_piles": 16,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-2625",
+        "station_name": "左營區U-POWER超級充電站（站點6）",
+        "district": "左營區",
+        "operator": "U-POWER",
+        "total_piles": 23,
+        "available_piles": 13,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-3913",
+        "station_name": "左營區TAIL特爾電力超級充電站（站點7）",
+        "district": "左營區",
+        "operator": "TAIL特爾電力",
+        "total_piles": 24,
+        "available_piles": 6,
+        "charging_fee": "每度電 7.5 元"
+    },
+    {
+        "station_id": "EV-KCG-3638",
+        "station_name": "左營區U-POWER超級充電站（站點8）",
+        "district": "左營區",
+        "operator": "U-POWER",
+        "total_piles": 5,
+        "available_piles": 0,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-5247",
+        "station_name": "左營區TAIL特爾電力超級充電站（站點9）",
+        "district": "左營區",
+        "operator": "TAIL特爾電力",
+        "total_piles": 23,
+        "available_piles": 6,
+        "charging_fee": "每度電 7.5 元"
+    },
+    {
+        "station_id": "EV-KCG-2238",
+        "station_name": "左營區EValue超級充電站（站點10）",
+        "district": "左營區",
+        "operator": "EValue",
+        "total_piles": 18,
+        "available_piles": 13,
+        "charging_fee": "每度電 7.5 元"
+    },
+    {
+        "station_id": "EV-KCG-5752",
+        "station_name": "左營區TAIL特爾電力超級充電站（站點11）",
+        "district": "左營區",
+        "operator": "TAIL特爾電力",
+        "total_piles": 17,
+        "available_piles": 3,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-8925",
+        "station_name": "左營區EVOASIS超級充電站（站點12）",
+        "district": "左營區",
+        "operator": "EVOASIS",
+        "total_piles": 9,
+        "available_piles": 2,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-3649",
+        "station_name": "左營區iCharging超級充電站（站點13）",
+        "district": "左營區",
+        "operator": "iCharging",
+        "total_piles": 14,
+        "available_piles": 11,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-1811",
+        "station_name": "左營區EValue超級充電站（站點14）",
+        "district": "左營區",
+        "operator": "EValue",
+        "total_piles": 8,
+        "available_piles": 4,
+        "charging_fee": "每度電 9.0 元"
+    },
+    {
+        "station_id": "EV-KCG-8489",
+        "station_name": "左營區U-POWER超級充電站（站點15）",
+        "district": "左營區",
+        "operator": "U-POWER",
+        "total_piles": 15,
+        "available_piles": 13,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-9951",
+        "station_name": "左營區EValue超級充電站（站點16）",
+        "district": "左營區",
+        "operator": "EValue",
+        "total_piles": 20,
+        "available_piles": 17,
+        "charging_fee": "每度電 7.5 元"
+    },
+    {
+        "station_id": "EV-KCG-9269",
+        "station_name": "左營區EValue超級充電站（站點17）",
+        "district": "左營區",
+        "operator": "EValue",
+        "total_piles": 24,
+        "available_piles": 14,
+        "charging_fee": "每度電 9.0 元"
+    },
+    {
+        "station_id": "EV-KCG-4192",
+        "station_name": "左營區iCharging超級充電站（站點18）",
+        "district": "左營區",
+        "operator": "iCharging",
+        "total_piles": 8,
+        "available_piles": 6,
+        "charging_fee": "每度電 9.0 元"
+    },
+    {
+        "station_id": "EV-KCG-9960",
+        "station_name": "左營區U-POWER超級充電站（站點19）",
+        "district": "左營區",
+        "operator": "U-POWER",
+        "total_piles": 11,
+        "available_piles": 2,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-2820",
+        "station_name": "左營區iCharging超級充電站（站點20）",
+        "district": "左營區",
+        "operator": "iCharging",
+        "total_piles": 5,
+        "available_piles": 0,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-9685",
+        "station_name": "左營區EValue超級充電站（站點21）",
+        "district": "左營區",
+        "operator": "EValue",
+        "total_piles": 5,
+        "available_piles": 0,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-5062",
+        "station_name": "左營區U-POWER超級充電站（站點22）",
+        "district": "左營區",
+        "operator": "U-POWER",
+        "total_piles": 19,
+        "available_piles": 5,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-9138",
+        "station_name": "左營區iCharging超級充電站（站點23）",
+        "district": "左營區",
+        "operator": "iCharging",
+        "total_piles": 14,
+        "available_piles": 12,
+        "charging_fee": "每度電 9.0 元"
+    },
+    {
+        "station_id": "EV-KCG-7517",
+        "station_name": "左營區EValue超級充電站（站點24）",
+        "district": "左營區",
+        "operator": "EValue",
+        "total_piles": 17,
+        "available_piles": 12,
+        "charging_fee": "每度電 9.0 元"
+    },
+    {
+        "station_id": "EV-KCG-4613",
+        "station_name": "左營區iCharging超級充電站（站點25）",
+        "district": "左營區",
+        "operator": "iCharging",
+        "total_piles": 5,
+        "available_piles": 0,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-2284",
+        "station_name": "左營區iCharging超級充電站（站點26）",
+        "district": "左營區",
+        "operator": "iCharging",
+        "total_piles": 4,
+        "available_piles": 4,
+        "charging_fee": "每度電 7.5 元"
+    },
+    {
+        "station_id": "EV-KCG-7086",
+        "station_name": "左營區U-POWER超級充電站（站點27）",
+        "district": "左營區",
+        "operator": "U-POWER",
+        "total_piles": 9,
+        "available_piles": 8,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-5776",
+        "station_name": "左營區iCharging超級充電站（站點28）",
+        "district": "左營區",
+        "operator": "iCharging",
+        "total_piles": 4,
+        "available_piles": 1,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-9612",
+        "station_name": "左營區EValue超級充電站（站點29）",
+        "district": "左營區",
+        "operator": "EValue",
+        "total_piles": 23,
+        "available_piles": 12,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-7326",
+        "station_name": "鳳山區TAIL特爾電力超級充電站（站點1）",
+        "district": "鳳山區",
+        "operator": "TAIL特爾電力",
+        "total_piles": 17,
+        "available_piles": 14,
+        "charging_fee": "每度電 7.5 元"
+    },
+    {
+        "station_id": "EV-KCG-8061",
+        "station_name": "鳳山區iCharging超級充電站（站點2）",
+        "district": "鳳山區",
+        "operator": "iCharging",
+        "total_piles": 24,
+        "available_piles": 19,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-4234",
+        "station_name": "鳳山區EVOASIS超級充電站（站點3）",
+        "district": "鳳山區",
+        "operator": "EVOASIS",
+        "total_piles": 14,
+        "available_piles": 9,
+        "charging_fee": "每度電 7.5 元"
+    },
+    {
+        "station_id": "EV-KCG-3124",
+        "station_name": "鳳山區iCharging超級充電站（站點4）",
+        "district": "鳳山區",
+        "operator": "iCharging",
+        "total_piles": 22,
+        "available_piles": 14,
+        "charging_fee": "每度電 9.0 元"
+    },
+    {
+        "station_id": "EV-KCG-2654",
+        "station_name": "鳳山區EValue超級充電站（站點5）",
+        "district": "鳳山區",
+        "operator": "EValue",
+        "total_piles": 7,
+        "available_piles": 4,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-6573",
+        "station_name": "鳳山區U-POWER超級充電站（站點6）",
+        "district": "鳳山區",
+        "operator": "U-POWER",
+        "total_piles": 4,
+        "available_piles": 4,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-8903",
+        "station_name": "鳳山區TAIL特爾電力超級充電站（站點7）",
+        "district": "鳳山區",
+        "operator": "TAIL特爾電力",
+        "total_piles": 9,
+        "available_piles": 0,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-4757",
+        "station_name": "鳳山區EValue超級充電站（站點8）",
+        "district": "鳳山區",
+        "operator": "EValue",
+        "total_piles": 14,
+        "available_piles": 2,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-3804",
+        "station_name": "鳳山區iCharging超級充電站（站點9）",
+        "district": "鳳山區",
+        "operator": "iCharging",
+        "total_piles": 13,
+        "available_piles": 5,
+        "charging_fee": "每度電 7.5 元"
+    },
+    {
+        "station_id": "EV-KCG-3625",
+        "station_name": "鳳山區EVOASIS超級充電站（站點10）",
+        "district": "鳳山區",
+        "operator": "EVOASIS",
+        "total_piles": 9,
+        "available_piles": 5,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-2901",
+        "station_name": "鳳山區EValue超級充電站（站點11）",
+        "district": "鳳山區",
+        "operator": "EValue",
+        "total_piles": 10,
+        "available_piles": 9,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-3422",
+        "station_name": "鳳山區EVOASIS超級充電站（站點12）",
+        "district": "鳳山區",
+        "operator": "EVOASIS",
+        "total_piles": 7,
+        "available_piles": 7,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-2980",
+        "station_name": "鳳山區U-POWER超級充電站（站點13）",
+        "district": "鳳山區",
+        "operator": "U-POWER",
+        "total_piles": 11,
+        "available_piles": 6,
+        "charging_fee": "每度電 7.5 元"
+    },
+    {
+        "station_id": "EV-KCG-6243",
+        "station_name": "鳳山區TAIL特爾電力超級充電站（站點14）",
+        "district": "鳳山區",
+        "operator": "TAIL特爾電力",
+        "total_piles": 15,
+        "available_piles": 10,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-5237",
+        "station_name": "鳳山區U-POWER超級充電站（站點15）",
+        "district": "鳳山區",
+        "operator": "U-POWER",
+        "total_piles": 16,
+        "available_piles": 9,
+        "charging_fee": "每度電 9.0 元"
+    },
+    {
+        "station_id": "EV-KCG-9426",
+        "station_name": "鳳山區EVOASIS超級充電站（站點16）",
+        "district": "鳳山區",
+        "operator": "EVOASIS",
+        "total_piles": 14,
+        "available_piles": 5,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-2601",
+        "station_name": "鳳山區EValue超級充電站（站點17）",
+        "district": "鳳山區",
+        "operator": "EValue",
+        "total_piles": 10,
+        "available_piles": 2,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-1766",
+        "station_name": "鳳山區U-POWER超級充電站（站點18）",
+        "district": "鳳山區",
+        "operator": "U-POWER",
+        "total_piles": 19,
+        "available_piles": 2,
+        "charging_fee": "每度電 7.5 元"
+    },
+    {
+        "station_id": "EV-KCG-1364",
+        "station_name": "鳳山區TAIL特爾電力超級充電站（站點19）",
+        "district": "鳳山區",
+        "operator": "TAIL特爾電力",
+        "total_piles": 17,
+        "available_piles": 9,
+        "charging_fee": "每度電 7.5 元"
+    },
+    {
+        "station_id": "EV-KCG-4501",
+        "station_name": "鳳山區U-POWER超級充電站（站點20）",
+        "district": "鳳山區",
+        "operator": "U-POWER",
+        "total_piles": 9,
+        "available_piles": 7,
+        "charging_fee": "每度電 7.5 元"
+    },
+    {
+        "station_id": "EV-KCG-2265",
+        "station_name": "鳳山區EValue超級充電站（站點21）",
+        "district": "鳳山區",
+        "operator": "EValue",
+        "total_piles": 15,
+        "available_piles": 15,
+        "charging_fee": "每度電 7.5 元"
+    },
+    {
+        "station_id": "EV-KCG-4202",
+        "station_name": "鳳山區EValue超級充電站（站點22）",
+        "district": "鳳山區",
+        "operator": "EValue",
+        "total_piles": 17,
+        "available_piles": 9,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-2083",
+        "station_name": "鳳山區iCharging超級充電站（站點23）",
+        "district": "鳳山區",
+        "operator": "iCharging",
+        "total_piles": 24,
+        "available_piles": 24,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-1469",
+        "station_name": "鳳山區EValue超級充電站（站點24）",
+        "district": "鳳山區",
+        "operator": "EValue",
+        "total_piles": 22,
+        "available_piles": 18,
+        "charging_fee": "每度電 7.5 元"
+    },
+    {
+        "station_id": "EV-KCG-2932",
+        "station_name": "鳳山區iCharging超級充電站（站點25）",
+        "district": "鳳山區",
+        "operator": "iCharging",
+        "total_piles": 15,
+        "available_piles": 5,
+        "charging_fee": "每度電 7.5 元"
+    },
+    {
+        "station_id": "EV-KCG-9280",
+        "station_name": "鳳山區U-POWER超級充電站（站點26）",
+        "district": "鳳山區",
+        "operator": "U-POWER",
+        "total_piles": 4,
+        "available_piles": 0,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-8137",
+        "station_name": "鳳山區TAIL特爾電力超級充電站（站點27）",
+        "district": "鳳山區",
+        "operator": "TAIL特爾電力",
+        "total_piles": 17,
+        "available_piles": 3,
+        "charging_fee": "每度電 9.0 元"
+    },
+    {
+        "station_id": "EV-KCG-4349",
+        "station_name": "鼓山區EValue超級充電站（站點1）",
+        "district": "鼓山區",
+        "operator": "EValue",
+        "total_piles": 11,
+        "available_piles": 0,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-4652",
+        "station_name": "鼓山區iCharging超級充電站（站點2）",
+        "district": "鼓山區",
+        "operator": "iCharging",
+        "total_piles": 23,
+        "available_piles": 20,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-8917",
+        "station_name": "鼓山區EValue超級充電站（站點3）",
+        "district": "鼓山區",
+        "operator": "EValue",
+        "total_piles": 20,
+        "available_piles": 13,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-7049",
+        "station_name": "鼓山區U-POWER超級充電站（站點4）",
+        "district": "鼓山區",
+        "operator": "U-POWER",
+        "total_piles": 24,
+        "available_piles": 0,
+        "charging_fee": "每度電 7.5 元"
+    },
+    {
+        "station_id": "EV-KCG-2899",
+        "station_name": "鼓山區EVOASIS超級充電站（站點5）",
+        "district": "鼓山區",
+        "operator": "EVOASIS",
+        "total_piles": 21,
+        "available_piles": 11,
+        "charging_fee": "每度電 9.0 元"
+    },
+    {
+        "station_id": "EV-KCG-1333",
+        "station_name": "鼓山區U-POWER超級充電站（站點6）",
+        "district": "鼓山區",
+        "operator": "U-POWER",
+        "total_piles": 13,
+        "available_piles": 10,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-5163",
+        "station_name": "鼓山區EValue超級充電站（站點7）",
+        "district": "鼓山區",
+        "operator": "EValue",
+        "total_piles": 10,
+        "available_piles": 4,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-5242",
+        "station_name": "鼓山區EValue超級充電站（站點8）",
+        "district": "鼓山區",
+        "operator": "EValue",
+        "total_piles": 18,
+        "available_piles": 3,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-4994",
+        "station_name": "鼓山區EVOASIS超級充電站（站點9）",
+        "district": "鼓山區",
+        "operator": "EVOASIS",
+        "total_piles": 21,
+        "available_piles": 17,
+        "charging_fee": "每度電 7.5 元"
+    },
+    {
+        "station_id": "EV-KCG-1395",
+        "station_name": "鼓山區EVOASIS超級充電站（站點10）",
+        "district": "鼓山區",
+        "operator": "EVOASIS",
+        "total_piles": 8,
+        "available_piles": 5,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-2893",
+        "station_name": "鼓山區iCharging超級充電站（站點11）",
+        "district": "鼓山區",
+        "operator": "iCharging",
+        "total_piles": 11,
+        "available_piles": 3,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-8136",
+        "station_name": "鼓山區EVOASIS超級充電站（站點12）",
+        "district": "鼓山區",
+        "operator": "EVOASIS",
+        "total_piles": 16,
+        "available_piles": 11,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-4112",
+        "station_name": "鼓山區U-POWER超級充電站（站點13）",
+        "district": "鼓山區",
+        "operator": "U-POWER",
+        "total_piles": 21,
+        "available_piles": 13,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-2777",
+        "station_name": "鼓山區EValue超級充電站（站點14）",
+        "district": "鼓山區",
+        "operator": "EValue",
+        "total_piles": 20,
+        "available_piles": 19,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-6238",
+        "station_name": "鼓山區iCharging超級充電站（站點15）",
+        "district": "鼓山區",
+        "operator": "iCharging",
+        "total_piles": 15,
+        "available_piles": 12,
+        "charging_fee": "每度電 7.5 元"
+    },
+    {
+        "station_id": "EV-KCG-4261",
+        "station_name": "鼓山區iCharging超級充電站（站點16）",
+        "district": "鼓山區",
+        "operator": "iCharging",
+        "total_piles": 9,
+        "available_piles": 3,
+        "charging_fee": "每度電 7.5 元"
+    },
+    {
+        "station_id": "EV-KCG-1020",
+        "station_name": "鼓山區EValue超級充電站（站點17）",
+        "district": "鼓山區",
+        "operator": "EValue",
+        "total_piles": 5,
+        "available_piles": 5,
+        "charging_fee": "每度電 7.5 元"
+    },
+    {
+        "station_id": "EV-KCG-3181",
+        "station_name": "鼓山區iCharging超級充電站（站點18）",
+        "district": "鼓山區",
+        "operator": "iCharging",
+        "total_piles": 16,
+        "available_piles": 11,
+        "charging_fee": "每度電 9.0 元"
+    },
+    {
+        "station_id": "EV-KCG-1971",
+        "station_name": "鼓山區EValue超級充電站（站點19）",
+        "district": "鼓山區",
+        "operator": "EValue",
+        "total_piles": 20,
+        "available_piles": 13,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-2264",
+        "station_name": "鼓山區iCharging超級充電站（站點20）",
+        "district": "鼓山區",
+        "operator": "iCharging",
+        "total_piles": 7,
+        "available_piles": 1,
+        "charging_fee": "每度電 9.0 元"
+    },
+    {
+        "station_id": "EV-KCG-5870",
+        "station_name": "鼓山區TAIL特爾電力超級充電站（站點21）",
+        "district": "鼓山區",
+        "operator": "TAIL特爾電力",
+        "total_piles": 7,
+        "available_piles": 5,
+        "charging_fee": "每度電 9.0 元"
+    },
+    {
+        "station_id": "EV-KCG-5368",
+        "station_name": "鼓山區EValue超級充電站（站點22）",
+        "district": "鼓山區",
+        "operator": "EValue",
+        "total_piles": 12,
+        "available_piles": 8,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-4202",
+        "station_name": "苓雅區EVOASIS超級充電站（站點1）",
+        "district": "苓雅區",
+        "operator": "EVOASIS",
+        "total_piles": 7,
+        "available_piles": 3,
+        "charging_fee": "每度電 9.0 元"
+    },
+    {
+        "station_id": "EV-KCG-3911",
+        "station_name": "苓雅區TAIL特爾電力超級充電站（站點2）",
+        "district": "苓雅區",
+        "operator": "TAIL特爾電力",
+        "total_piles": 13,
+        "available_piles": 10,
+        "charging_fee": "每度電 7.5 元"
+    },
+    {
+        "station_id": "EV-KCG-4621",
+        "station_name": "苓雅區EVOASIS超級充電站（站點3）",
+        "district": "苓雅區",
+        "operator": "EVOASIS",
+        "total_piles": 12,
+        "available_piles": 5,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-9300",
+        "station_name": "苓雅區EVOASIS超級充電站（站點4）",
+        "district": "苓雅區",
+        "operator": "EVOASIS",
+        "total_piles": 13,
+        "available_piles": 0,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-4444",
+        "station_name": "苓雅區TAIL特爾電力超級充電站（站點5）",
+        "district": "苓雅區",
+        "operator": "TAIL特爾電力",
+        "total_piles": 23,
+        "available_piles": 11,
+        "charging_fee": "每度電 7.5 元"
+    },
+    {
+        "station_id": "EV-KCG-2247",
+        "station_name": "苓雅區U-POWER超級充電站（站點6）",
+        "district": "苓雅區",
+        "operator": "U-POWER",
+        "total_piles": 15,
+        "available_piles": 9,
+        "charging_fee": "每度電 9.0 元"
+    },
+    {
+        "station_id": "EV-KCG-2419",
+        "station_name": "苓雅區EValue超級充電站（站點7）",
+        "district": "苓雅區",
+        "operator": "EValue",
+        "total_piles": 21,
+        "available_piles": 18,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-9418",
+        "station_name": "苓雅區EValue超級充電站（站點8）",
+        "district": "苓雅區",
+        "operator": "EValue",
+        "total_piles": 17,
+        "available_piles": 5,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-4851",
+        "station_name": "苓雅區iCharging超級充電站（站點9）",
+        "district": "苓雅區",
+        "operator": "iCharging",
+        "total_piles": 4,
+        "available_piles": 4,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-3875",
+        "station_name": "苓雅區EValue超級充電站（站點10）",
+        "district": "苓雅區",
+        "operator": "EValue",
+        "total_piles": 7,
+        "available_piles": 1,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-3011",
+        "station_name": "苓雅區iCharging超級充電站（站點11）",
+        "district": "苓雅區",
+        "operator": "iCharging",
+        "total_piles": 7,
+        "available_piles": 3,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-1168",
+        "station_name": "苓雅區EValue超級充電站（站點12）",
+        "district": "苓雅區",
+        "operator": "EValue",
+        "total_piles": 24,
+        "available_piles": 3,
+        "charging_fee": "每度電 9.0 元"
+    },
+    {
+        "station_id": "EV-KCG-7185",
+        "station_name": "苓雅區EValue超級充電站（站點13）",
+        "district": "苓雅區",
+        "operator": "EValue",
+        "total_piles": 14,
+        "available_piles": 8,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-5984",
+        "station_name": "苓雅區iCharging超級充電站（站點14）",
+        "district": "苓雅區",
+        "operator": "iCharging",
+        "total_piles": 10,
+        "available_piles": 1,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-9336",
+        "station_name": "苓雅區EValue超級充電站（站點15）",
+        "district": "苓雅區",
+        "operator": "EValue",
+        "total_piles": 15,
+        "available_piles": 14,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-6835",
+        "station_name": "苓雅區TAIL特爾電力超級充電站（站點16）",
+        "district": "苓雅區",
+        "operator": "TAIL特爾電力",
+        "total_piles": 12,
+        "available_piles": 9,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-3110",
+        "station_name": "苓雅區U-POWER超級充電站（站點17）",
+        "district": "苓雅區",
+        "operator": "U-POWER",
+        "total_piles": 16,
+        "available_piles": 10,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-4617",
+        "station_name": "苓雅區U-POWER超級充電站（站點18）",
+        "district": "苓雅區",
+        "operator": "U-POWER",
+        "total_piles": 15,
+        "available_piles": 2,
+        "charging_fee": "每度電 9.0 元"
+    },
+    {
+        "station_id": "EV-KCG-7531",
+        "station_name": "苓雅區TAIL特爾電力超級充電站（站點19）",
+        "district": "苓雅區",
+        "operator": "TAIL特爾電力",
+        "total_piles": 5,
+        "available_piles": 3,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-6675",
+        "station_name": "苓雅區U-POWER超級充電站（站點20）",
+        "district": "苓雅區",
+        "operator": "U-POWER",
+        "total_piles": 14,
+        "available_piles": 4,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-1106",
+        "station_name": "苓雅區EValue超級充電站（站點21）",
+        "district": "苓雅區",
+        "operator": "EValue",
+        "total_piles": 7,
+        "available_piles": 5,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-5662",
+        "station_name": "苓雅區iCharging超級充電站（站點22）",
+        "district": "苓雅區",
+        "operator": "iCharging",
+        "total_piles": 10,
+        "available_piles": 3,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-7652",
+        "station_name": "前鎮區U-POWER超級充電站（站點1）",
+        "district": "前鎮區",
+        "operator": "U-POWER",
+        "total_piles": 19,
+        "available_piles": 1,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-9932",
+        "station_name": "前鎮區EValue超級充電站（站點2）",
+        "district": "前鎮區",
+        "operator": "EValue",
+        "total_piles": 15,
+        "available_piles": 14,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-7042",
+        "station_name": "前鎮區U-POWER超級充電站（站點3）",
+        "district": "前鎮區",
+        "operator": "U-POWER",
+        "total_piles": 19,
+        "available_piles": 19,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-4887",
+        "station_name": "前鎮區TAIL特爾電力超級充電站（站點4）",
+        "district": "前鎮區",
+        "operator": "TAIL特爾電力",
+        "total_piles": 18,
+        "available_piles": 12,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-3596",
+        "station_name": "前鎮區EVOASIS超級充電站（站點5）",
+        "district": "前鎮區",
+        "operator": "EVOASIS",
+        "total_piles": 11,
+        "available_piles": 5,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-9200",
+        "station_name": "前鎮區EValue超級充電站（站點6）",
+        "district": "前鎮區",
+        "operator": "EValue",
+        "total_piles": 14,
+        "available_piles": 8,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-7094",
+        "station_name": "前鎮區U-POWER超級充電站（站點7）",
+        "district": "前鎮區",
+        "operator": "U-POWER",
+        "total_piles": 15,
+        "available_piles": 15,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-2343",
+        "station_name": "前鎮區iCharging超級充電站（站點8）",
+        "district": "前鎮區",
+        "operator": "iCharging",
+        "total_piles": 6,
+        "available_piles": 2,
+        "charging_fee": "每度電 7.5 元"
+    },
+    {
+        "station_id": "EV-KCG-3274",
+        "station_name": "前鎮區TAIL特爾電力超級充電站（站點9）",
+        "district": "前鎮區",
+        "operator": "TAIL特爾電力",
+        "total_piles": 9,
+        "available_piles": 6,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-3293",
+        "station_name": "前鎮區TAIL特爾電力超級充電站（站點10）",
+        "district": "前鎮區",
+        "operator": "TAIL特爾電力",
+        "total_piles": 17,
+        "available_piles": 0,
+        "charging_fee": "每度電 9.0 元"
+    },
+    {
+        "station_id": "EV-KCG-2938",
+        "station_name": "前鎮區U-POWER超級充電站（站點11）",
+        "district": "前鎮區",
+        "operator": "U-POWER",
+        "total_piles": 11,
+        "available_piles": 0,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-6568",
+        "station_name": "前鎮區TAIL特爾電力超級充電站（站點12）",
+        "district": "前鎮區",
+        "operator": "TAIL特爾電力",
+        "total_piles": 14,
+        "available_piles": 4,
+        "charging_fee": "每度電 7.5 元"
+    },
+    {
+        "station_id": "EV-KCG-6333",
+        "station_name": "前鎮區U-POWER超級充電站（站點13）",
+        "district": "前鎮區",
+        "operator": "U-POWER",
+        "total_piles": 4,
+        "available_piles": 0,
+        "charging_fee": "每度電 7.5 元"
+    },
+    {
+        "station_id": "EV-KCG-6607",
+        "station_name": "前鎮區EVOASIS超級充電站（站點14）",
+        "district": "前鎮區",
+        "operator": "EVOASIS",
+        "total_piles": 8,
+        "available_piles": 4,
+        "charging_fee": "每度電 9.0 元"
+    },
+    {
+        "station_id": "EV-KCG-7105",
+        "station_name": "前鎮區iCharging超級充電站（站點15）",
+        "district": "前鎮區",
+        "operator": "iCharging",
+        "total_piles": 16,
+        "available_piles": 9,
+        "charging_fee": "每度電 9.0 元"
+    },
+    {
+        "station_id": "EV-KCG-3409",
+        "station_name": "前鎮區EVOASIS超級充電站（站點16）",
+        "district": "前鎮區",
+        "operator": "EVOASIS",
+        "total_piles": 4,
+        "available_piles": 1,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-6411",
+        "station_name": "前鎮區EVOASIS超級充電站（站點17）",
+        "district": "前鎮區",
+        "operator": "EVOASIS",
+        "total_piles": 10,
+        "available_piles": 4,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-3395",
+        "station_name": "前鎮區TAIL特爾電力超級充電站（站點18）",
+        "district": "前鎮區",
+        "operator": "TAIL特爾電力",
+        "total_piles": 16,
+        "available_piles": 1,
+        "charging_fee": "每度電 7.5 元"
+    },
+    {
+        "station_id": "EV-KCG-5477",
+        "station_name": "前鎮區EValue超級充電站（站點19）",
+        "district": "前鎮區",
+        "operator": "EValue",
+        "total_piles": 13,
+        "available_piles": 6,
+        "charging_fee": "每度電 7.5 元"
+    },
+    {
+        "station_id": "EV-KCG-2649",
+        "station_name": "前鎮區TAIL特爾電力超級充電站（站點20）",
+        "district": "前鎮區",
+        "operator": "TAIL特爾電力",
+        "total_piles": 24,
+        "available_piles": 22,
+        "charging_fee": "每度電 9.0 元"
+    },
+    {
+        "station_id": "EV-KCG-5657",
+        "station_name": "前鎮區U-POWER超級充電站（站點21）",
+        "district": "前鎮區",
+        "operator": "U-POWER",
+        "total_piles": 13,
+        "available_piles": 1,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-2791",
+        "station_name": "前鎮區TAIL特爾電力超級充電站（站點22）",
+        "district": "前鎮區",
+        "operator": "TAIL特爾電力",
+        "total_piles": 11,
+        "available_piles": 6,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-9330",
+        "station_name": "前鎮區EValue超級充電站（站點23）",
+        "district": "前鎮區",
+        "operator": "EValue",
+        "total_piles": 10,
+        "available_piles": 6,
+        "charging_fee": "每度電 7.5 元"
+    },
+    {
+        "station_id": "EV-KCG-6528",
+        "station_name": "楠梓區iCharging超級充電站（站點1）",
+        "district": "楠梓區",
+        "operator": "iCharging",
+        "total_piles": 17,
+        "available_piles": 17,
+        "charging_fee": "每度電 9.0 元"
+    },
+    {
+        "station_id": "EV-KCG-5226",
+        "station_name": "楠梓區EVOASIS超級充電站（站點2）",
+        "district": "楠梓區",
+        "operator": "EVOASIS",
+        "total_piles": 8,
+        "available_piles": 6,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-7797",
+        "station_name": "楠梓區U-POWER超級充電站（站點3）",
+        "district": "楠梓區",
+        "operator": "U-POWER",
+        "total_piles": 10,
+        "available_piles": 2,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-5899",
+        "station_name": "楠梓區EValue超級充電站（站點4）",
+        "district": "楠梓區",
+        "operator": "EValue",
+        "total_piles": 17,
+        "available_piles": 9,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-4724",
+        "station_name": "楠梓區U-POWER超級充電站（站點5）",
+        "district": "楠梓區",
+        "operator": "U-POWER",
+        "total_piles": 9,
+        "available_piles": 5,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-1185",
+        "station_name": "楠梓區U-POWER超級充電站（站點6）",
+        "district": "楠梓區",
+        "operator": "U-POWER",
+        "total_piles": 4,
+        "available_piles": 2,
+        "charging_fee": "每度電 7.5 元"
+    },
+    {
+        "station_id": "EV-KCG-8179",
+        "station_name": "楠梓區TAIL特爾電力超級充電站（站點7）",
+        "district": "楠梓區",
+        "operator": "TAIL特爾電力",
+        "total_piles": 13,
+        "available_piles": 13,
+        "charging_fee": "每度電 9.0 元"
+    },
+    {
+        "station_id": "EV-KCG-8028",
+        "station_name": "楠梓區U-POWER超級充電站（站點8）",
+        "district": "楠梓區",
+        "operator": "U-POWER",
+        "total_piles": 21,
+        "available_piles": 18,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-2020",
+        "station_name": "楠梓區U-POWER超級充電站（站點9）",
+        "district": "楠梓區",
+        "operator": "U-POWER",
+        "total_piles": 4,
+        "available_piles": 3,
+        "charging_fee": "每度電 9.0 元"
+    },
+    {
+        "station_id": "EV-KCG-8969",
+        "station_name": "楠梓區EValue超級充電站（站點10）",
+        "district": "楠梓區",
+        "operator": "EValue",
+        "total_piles": 4,
+        "available_piles": 2,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-3808",
+        "station_name": "楠梓區U-POWER超級充電站（站點11）",
+        "district": "楠梓區",
+        "operator": "U-POWER",
+        "total_piles": 5,
+        "available_piles": 1,
+        "charging_fee": "每度電 9.0 元"
+    },
+    {
+        "station_id": "EV-KCG-2482",
+        "station_name": "楠梓區U-POWER超級充電站（站點12）",
+        "district": "楠梓區",
+        "operator": "U-POWER",
+        "total_piles": 21,
+        "available_piles": 20,
+        "charging_fee": "每度電 7.5 元"
+    },
+    {
+        "station_id": "EV-KCG-9417",
+        "station_name": "楠梓區U-POWER超級充電站（站點13）",
+        "district": "楠梓區",
+        "operator": "U-POWER",
+        "total_piles": 4,
+        "available_piles": 0,
+        "charging_fee": "每度電 9.0 元"
+    },
+    {
+        "station_id": "EV-KCG-1164",
+        "station_name": "楠梓區iCharging超級充電站（站點14）",
+        "district": "楠梓區",
+        "operator": "iCharging",
+        "total_piles": 4,
+        "available_piles": 4,
+        "charging_fee": "每度電 7.5 元"
+    },
+    {
+        "station_id": "EV-KCG-2895",
+        "station_name": "楠梓區iCharging超級充電站（站點15）",
+        "district": "楠梓區",
+        "operator": "iCharging",
+        "total_piles": 13,
+        "available_piles": 4,
+        "charging_fee": "每度電 9.0 元"
+    },
+    {
+        "station_id": "EV-KCG-1867",
+        "station_name": "楠梓區EVOASIS超級充電站（站點16）",
+        "district": "楠梓區",
+        "operator": "EVOASIS",
+        "total_piles": 15,
+        "available_piles": 10,
+        "charging_fee": "每度電 7.5 元"
+    },
+    {
+        "station_id": "EV-KCG-1739",
+        "station_name": "楠梓區U-POWER超級充電站（站點17）",
+        "district": "楠梓區",
+        "operator": "U-POWER",
+        "total_piles": 20,
+        "available_piles": 19,
+        "charging_fee": "每度電 7.5 元"
+    },
+    {
+        "station_id": "EV-KCG-3014",
+        "station_name": "楠梓區EVOASIS超級充電站（站點18）",
+        "district": "楠梓區",
+        "operator": "EVOASIS",
+        "total_piles": 12,
+        "available_piles": 7,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-9240",
+        "station_name": "楠梓區EVOASIS超級充電站（站點19）",
+        "district": "楠梓區",
+        "operator": "EVOASIS",
+        "total_piles": 5,
+        "available_piles": 3,
+        "charging_fee": "每度電 7.5 元"
+    },
+    {
+        "station_id": "EV-KCG-4669",
+        "station_name": "楠梓區U-POWER超級充電站（站點20）",
+        "district": "楠梓區",
+        "operator": "U-POWER",
+        "total_piles": 15,
+        "available_piles": 0,
+        "charging_fee": "每度電 7.5 元"
+    },
+    {
+        "station_id": "EV-KCG-4912",
+        "station_name": "楠梓區U-POWER超級充電站（站點21）",
+        "district": "楠梓區",
+        "operator": "U-POWER",
+        "total_piles": 8,
+        "available_piles": 5,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-1494",
+        "station_name": "新興區TAIL特爾電力超級充電站（站點1）",
+        "district": "新興區",
+        "operator": "TAIL特爾電力",
+        "total_piles": 24,
+        "available_piles": 12,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-1773",
+        "station_name": "新興區U-POWER超級充電站（站點2）",
+        "district": "新興區",
+        "operator": "U-POWER",
+        "total_piles": 19,
+        "available_piles": 11,
+        "charging_fee": "每度電 9.0 元"
+    },
+    {
+        "station_id": "EV-KCG-3646",
+        "station_name": "新興區U-POWER超級充電站（站點3）",
+        "district": "新興區",
+        "operator": "U-POWER",
+        "total_piles": 8,
+        "available_piles": 1,
+        "charging_fee": "每度電 9.0 元"
+    },
+    {
+        "station_id": "EV-KCG-9854",
+        "station_name": "新興區U-POWER超級充電站（站點4）",
+        "district": "新興區",
+        "operator": "U-POWER",
+        "total_piles": 19,
+        "available_piles": 7,
+        "charging_fee": "每度電 9.0 元"
+    },
+    {
+        "station_id": "EV-KCG-5747",
+        "station_name": "新興區U-POWER超級充電站（站點5）",
+        "district": "新興區",
+        "operator": "U-POWER",
+        "total_piles": 18,
+        "available_piles": 6,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-5920",
+        "station_name": "新興區U-POWER超級充電站（站點6）",
+        "district": "新興區",
+        "operator": "U-POWER",
+        "total_piles": 13,
+        "available_piles": 7,
+        "charging_fee": "每度電 9.0 元"
+    },
+    {
+        "station_id": "EV-KCG-1071",
+        "station_name": "新興區EVOASIS超級充電站（站點7）",
+        "district": "新興區",
+        "operator": "EVOASIS",
+        "total_piles": 14,
+        "available_piles": 13,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-1238",
+        "station_name": "新興區EVOASIS超級充電站（站點8）",
+        "district": "新興區",
+        "operator": "EVOASIS",
+        "total_piles": 18,
+        "available_piles": 15,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-9975",
+        "station_name": "新興區EVOASIS超級充電站（站點9）",
+        "district": "新興區",
+        "operator": "EVOASIS",
+        "total_piles": 21,
+        "available_piles": 11,
+        "charging_fee": "每度電 7.5 元"
+    },
+    {
+        "station_id": "EV-KCG-1946",
+        "station_name": "新興區TAIL特爾電力超級充電站（站點10）",
+        "district": "新興區",
+        "operator": "TAIL特爾電力",
+        "total_piles": 23,
+        "available_piles": 1,
+        "charging_fee": "每度電 7.5 元"
+    },
+    {
+        "station_id": "EV-KCG-2397",
+        "station_name": "新興區EVOASIS超級充電站（站點11）",
+        "district": "新興區",
+        "operator": "EVOASIS",
+        "total_piles": 12,
+        "available_piles": 10,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-3301",
+        "station_name": "新興區TAIL特爾電力超級充電站（站點12）",
+        "district": "新興區",
+        "operator": "TAIL特爾電力",
+        "total_piles": 16,
+        "available_piles": 4,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-1877",
+        "station_name": "新興區TAIL特爾電力超級充電站（站點13）",
+        "district": "新興區",
+        "operator": "TAIL特爾電力",
+        "total_piles": 8,
+        "available_piles": 4,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-6249",
+        "station_name": "前金區EVOASIS超級充電站（站點1）",
+        "district": "前金區",
+        "operator": "EVOASIS",
+        "total_piles": 7,
+        "available_piles": 2,
+        "charging_fee": "每度電 7.5 元"
+    },
+    {
+        "station_id": "EV-KCG-8982",
+        "station_name": "前金區EVOASIS超級充電站（站點2）",
+        "district": "前金區",
+        "operator": "EVOASIS",
+        "total_piles": 6,
+        "available_piles": 5,
+        "charging_fee": "每度電 7.5 元"
+    },
+    {
+        "station_id": "EV-KCG-2753",
+        "station_name": "前金區U-POWER超級充電站（站點3）",
+        "district": "前金區",
+        "operator": "U-POWER",
+        "total_piles": 14,
+        "available_piles": 4,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-2123",
+        "station_name": "前金區EValue超級充電站（站點4）",
+        "district": "前金區",
+        "operator": "EValue",
+        "total_piles": 18,
+        "available_piles": 8,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-8532",
+        "station_name": "前金區EVOASIS超級充電站（站點5）",
+        "district": "前金區",
+        "operator": "EVOASIS",
+        "total_piles": 15,
+        "available_piles": 1,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-7547",
+        "station_name": "前金區iCharging超級充電站（站點6）",
+        "district": "前金區",
+        "operator": "iCharging",
+        "total_piles": 23,
+        "available_piles": 0,
+        "charging_fee": "每度電 9.0 元"
+    },
+    {
+        "station_id": "EV-KCG-9750",
+        "station_name": "前金區U-POWER超級充電站（站點7）",
+        "district": "前金區",
+        "operator": "U-POWER",
+        "total_piles": 15,
+        "available_piles": 11,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-2296",
+        "station_name": "前金區EVOASIS超級充電站（站點8）",
+        "district": "前金區",
+        "operator": "EVOASIS",
+        "total_piles": 12,
+        "available_piles": 5,
+        "charging_fee": "每度電 7.5 元"
+    },
+    {
+        "station_id": "EV-KCG-8298",
+        "station_name": "前金區EVOASIS超級充電站（站點9）",
+        "district": "前金區",
+        "operator": "EVOASIS",
+        "total_piles": 5,
+        "available_piles": 0,
+        "charging_fee": "每度電 7.5 元"
+    },
+    {
+        "station_id": "EV-KCG-3775",
+        "station_name": "小港區EVOASIS超級充電站（站點1）",
+        "district": "小港區",
+        "operator": "EVOASIS",
+        "total_piles": 15,
+        "available_piles": 12,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-5764",
+        "station_name": "小港區EValue超級充電站（站點2）",
+        "district": "小港區",
+        "operator": "EValue",
+        "total_piles": 23,
+        "available_piles": 14,
+        "charging_fee": "每度電 7.5 元"
+    },
+    {
+        "station_id": "EV-KCG-1570",
+        "station_name": "小港區EVOASIS超級充電站（站點3）",
+        "district": "小港區",
+        "operator": "EVOASIS",
+        "total_piles": 13,
+        "available_piles": 12,
+        "charging_fee": "每度電 9.0 元"
+    },
+    {
+        "station_id": "EV-KCG-1572",
+        "station_name": "小港區iCharging超級充電站（站點4）",
+        "district": "小港區",
+        "operator": "iCharging",
+        "total_piles": 5,
+        "available_piles": 1,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-1715",
+        "station_name": "小港區iCharging超級充電站（站點5）",
+        "district": "小港區",
+        "operator": "iCharging",
+        "total_piles": 22,
+        "available_piles": 16,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-3584",
+        "station_name": "小港區iCharging超級充電站（站點6）",
+        "district": "小港區",
+        "operator": "iCharging",
+        "total_piles": 24,
+        "available_piles": 23,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-9969",
+        "station_name": "小港區iCharging超級充電站（站點7）",
+        "district": "小港區",
+        "operator": "iCharging",
+        "total_piles": 9,
+        "available_piles": 0,
+        "charging_fee": "每度電 9.0 元"
+    },
+    {
+        "station_id": "EV-KCG-5340",
+        "station_name": "小港區EValue超級充電站（站點8）",
+        "district": "小港區",
+        "operator": "EValue",
+        "total_piles": 5,
+        "available_piles": 4,
+        "charging_fee": "每度電 7.5 元"
+    },
+    {
+        "station_id": "EV-KCG-1790",
+        "station_name": "小港區EVOASIS超級充電站（站點9）",
+        "district": "小港區",
+        "operator": "EVOASIS",
+        "total_piles": 17,
+        "available_piles": 8,
+        "charging_fee": "每度電 7.5 元"
+    },
+    {
+        "station_id": "EV-KCG-5764",
+        "station_name": "小港區U-POWER超級充電站（站點10）",
+        "district": "小港區",
+        "operator": "U-POWER",
+        "total_piles": 17,
+        "available_piles": 16,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-5970",
+        "station_name": "小港區U-POWER超級充電站（站點11）",
+        "district": "小港區",
+        "operator": "U-POWER",
+        "total_piles": 20,
+        "available_piles": 15,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-1531",
+        "station_name": "鹽埕區iCharging超級充電站（站點1）",
+        "district": "鹽埕區",
+        "operator": "iCharging",
+        "total_piles": 22,
+        "available_piles": 14,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-5351",
+        "station_name": "鹽埕區EVOASIS超級充電站（站點2）",
+        "district": "鹽埕區",
+        "operator": "EVOASIS",
+        "total_piles": 23,
+        "available_piles": 23,
+        "charging_fee": "每度電 9.0 元"
+    },
+    {
+        "station_id": "EV-KCG-8450",
+        "station_name": "鹽埕區iCharging超級充電站（站點3）",
+        "district": "鹽埕區",
+        "operator": "iCharging",
+        "total_piles": 13,
+        "available_piles": 11,
+        "charging_fee": "每度電 9.0 元"
+    },
+    {
+        "station_id": "EV-KCG-9476",
+        "station_name": "鹽埕區TAIL特爾電力超級充電站（站點4）",
+        "district": "鹽埕區",
+        "operator": "TAIL特爾電力",
+        "total_piles": 24,
+        "available_piles": 16,
+        "charging_fee": "每度電 9.0 元"
+    },
+    {
+        "station_id": "EV-KCG-4835",
+        "station_name": "鹽埕區EVOASIS超級充電站（站點5）",
+        "district": "鹽埕區",
+        "operator": "EVOASIS",
+        "total_piles": 19,
+        "available_piles": 14,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-1834",
+        "station_name": "鹽埕區EVOASIS超級充電站（站點6）",
+        "district": "鹽埕區",
+        "operator": "EVOASIS",
+        "total_piles": 21,
+        "available_piles": 21,
+        "charging_fee": "每度電 9.0 元"
+    },
+    {
+        "station_id": "EV-KCG-5226",
+        "station_name": "鹽埕區EVOASIS超級充電站（站點7）",
+        "district": "鹽埕區",
+        "operator": "EVOASIS",
+        "total_piles": 16,
+        "available_piles": 13,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-7387",
+        "station_name": "鹽埕區U-POWER超級充電站（站點8）",
+        "district": "鹽埕區",
+        "operator": "U-POWER",
+        "total_piles": 9,
+        "available_piles": 7,
+        "charging_fee": "每度電 9.0 元"
+    },
+    {
+        "station_id": "EV-KCG-1325",
+        "station_name": "鹽埕區EValue超級充電站（站點9）",
+        "district": "鹽埕區",
+        "operator": "EValue",
+        "total_piles": 11,
+        "available_piles": 3,
+        "charging_fee": "每度電 9.0 元"
+    },
+    {
+        "station_id": "EV-KCG-4824",
+        "station_name": "鹽埕區iCharging超級充電站（站點10）",
+        "district": "鹽埕區",
+        "operator": "iCharging",
+        "total_piles": 19,
+        "available_piles": 11,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-3245",
+        "station_name": "鹽埕區U-POWER超級充電站（站點11）",
+        "district": "鹽埕區",
+        "operator": "U-POWER",
+        "total_piles": 20,
+        "available_piles": 13,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-3740",
+        "station_name": "鹽埕區U-POWER超級充電站（站點12）",
+        "district": "鹽埕區",
+        "operator": "U-POWER",
+        "total_piles": 17,
+        "available_piles": 17,
+        "charging_fee": "每度電 9.0 元"
+    },
+    {
+        "station_id": "EV-KCG-1223",
+        "station_name": "仁武區EValue超級充電站（站點1）",
+        "district": "仁武區",
+        "operator": "EValue",
+        "total_piles": 23,
+        "available_piles": 1,
+        "charging_fee": "每度電 9.0 元"
+    },
+    {
+        "station_id": "EV-KCG-1127",
+        "station_name": "仁武區EVOASIS超級充電站（站點2）",
+        "district": "仁武區",
+        "operator": "EVOASIS",
+        "total_piles": 24,
+        "available_piles": 6,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-3836",
+        "station_name": "仁武區EVOASIS超級充電站（站點3）",
+        "district": "仁武區",
+        "operator": "EVOASIS",
+        "total_piles": 8,
+        "available_piles": 3,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-8162",
+        "station_name": "仁武區TAIL特爾電力超級充電站（站點4）",
+        "district": "仁武區",
+        "operator": "TAIL特爾電力",
+        "total_piles": 13,
+        "available_piles": 8,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-3686",
+        "station_name": "仁武區TAIL特爾電力超級充電站（站點5）",
+        "district": "仁武區",
+        "operator": "TAIL特爾電力",
+        "total_piles": 11,
+        "available_piles": 10,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-5630",
+        "station_name": "大寮區EVOASIS超級充電站（站點1）",
+        "district": "大寮區",
+        "operator": "EVOASIS",
+        "total_piles": 16,
+        "available_piles": 5,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-9614",
+        "station_name": "大寮區iCharging超級充電站（站點2）",
+        "district": "大寮區",
+        "operator": "iCharging",
+        "total_piles": 17,
+        "available_piles": 15,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-3767",
+        "station_name": "大寮區TAIL特爾電力超級充電站（站點3）",
+        "district": "大寮區",
+        "operator": "TAIL特爾電力",
+        "total_piles": 9,
+        "available_piles": 0,
+        "charging_fee": "每度電 9.0 元"
+    },
+    {
+        "station_id": "EV-KCG-4908",
+        "station_name": "大寮區EVOASIS超級充電站（站點4）",
+        "district": "大寮區",
+        "operator": "EVOASIS",
+        "total_piles": 6,
+        "available_piles": 6,
+        "charging_fee": "每度電 7.5 元"
+    },
+    {
+        "station_id": "EV-KCG-8198",
+        "station_name": "大寮區iCharging超級充電站（站點5）",
+        "district": "大寮區",
+        "operator": "iCharging",
+        "total_piles": 17,
+        "available_piles": 14,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-5744",
+        "station_name": "大寮區TAIL特爾電力超級充電站（站點6）",
+        "district": "大寮區",
+        "operator": "TAIL特爾電力",
+        "total_piles": 15,
+        "available_piles": 10,
+        "charging_fee": "每度電 7.5 元"
+    },
+    {
+        "station_id": "EV-KCG-8560",
+        "station_name": "大寮區TAIL特爾電力超級充電站（站點7）",
+        "district": "大寮區",
+        "operator": "TAIL特爾電力",
+        "total_piles": 4,
+        "available_piles": 0,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-4723",
+        "station_name": "大寮區EValue超級充電站（站點8）",
+        "district": "大寮區",
+        "operator": "EValue",
+        "total_piles": 10,
+        "available_piles": 9,
+        "charging_fee": "每度電 9.0 元"
+    },
+    {
+        "station_id": "EV-KCG-6228",
+        "station_name": "大寮區EVOASIS超級充電站（站點9）",
+        "district": "大寮區",
+        "operator": "EVOASIS",
+        "total_piles": 20,
+        "available_piles": 4,
+        "charging_fee": "每度電 9.0 元"
+    },
+    {
+        "station_id": "EV-KCG-1093",
+        "station_name": "大寮區EValue超級充電站（站點10）",
+        "district": "大寮區",
+        "operator": "EValue",
+        "total_piles": 7,
+        "available_piles": 5,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-2486",
+        "station_name": "大寮區iCharging超級充電站（站點11）",
+        "district": "大寮區",
+        "operator": "iCharging",
+        "total_piles": 22,
+        "available_piles": 14,
+        "charging_fee": "每度電 7.5 元"
+    },
+    {
+        "station_id": "EV-KCG-4617",
+        "station_name": "大寮區EVOASIS超級充電站（站點12）",
+        "district": "大寮區",
+        "operator": "EVOASIS",
+        "total_piles": 4,
+        "available_piles": 4,
+        "charging_fee": "每度電 9.0 元"
+    },
+    {
+        "station_id": "EV-KCG-2279",
+        "station_name": "鳥松區EValue超級充電站（站點1）",
+        "district": "鳥松區",
+        "operator": "EValue",
+        "total_piles": 4,
+        "available_piles": 2,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-7054",
+        "station_name": "鳥松區iCharging超級充電站（站點2）",
+        "district": "鳥松區",
+        "operator": "iCharging",
+        "total_piles": 22,
+        "available_piles": 21,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-1087",
+        "station_name": "鳥松區TAIL特爾電力超級充電站（站點3）",
+        "district": "鳥松區",
+        "operator": "TAIL特爾電力",
+        "total_piles": 12,
+        "available_piles": 5,
+        "charging_fee": "每度電 7.5 元"
+    },
+    {
+        "station_id": "EV-KCG-5875",
+        "station_name": "鳥松區iCharging超級充電站（站點4）",
+        "district": "鳥松區",
+        "operator": "iCharging",
+        "total_piles": 9,
+        "available_piles": 0,
+        "charging_fee": "每度電 9.0 元"
+    },
+    {
+        "station_id": "EV-KCG-8582",
+        "station_name": "鳥松區U-POWER超級充電站（站點5）",
+        "district": "鳥松區",
+        "operator": "U-POWER",
+        "total_piles": 7,
+        "available_piles": 4,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-2728",
+        "station_name": "鳥松區U-POWER超級充電站（站點6）",
+        "district": "鳥松區",
+        "operator": "U-POWER",
+        "total_piles": 18,
+        "available_piles": 13,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-1379",
+        "station_name": "鳥松區EVOASIS超級充電站（站點7）",
+        "district": "鳥松區",
+        "operator": "EVOASIS",
+        "total_piles": 19,
+        "available_piles": 3,
+        "charging_fee": "每度電 7.5 元"
+    },
+    {
+        "station_id": "EV-KCG-5886",
+        "station_name": "鳥松區EVOASIS超級充電站（站點8）",
+        "district": "鳥松區",
+        "operator": "EVOASIS",
+        "total_piles": 22,
+        "available_piles": 8,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-3963",
+        "station_name": "鳥松區iCharging超級充電站（站點9）",
+        "district": "鳥松區",
+        "operator": "iCharging",
+        "total_piles": 24,
+        "available_piles": 2,
+        "charging_fee": "每度電 9.0 元"
+    },
+    {
+        "station_id": "EV-KCG-6445",
+        "station_name": "鳥松區TAIL特爾電力超級充電站（站點10）",
+        "district": "鳥松區",
+        "operator": "TAIL特爾電力",
+        "total_piles": 20,
+        "available_piles": 14,
+        "charging_fee": "每度電 7.5 元"
+    },
+    {
+        "station_id": "EV-KCG-5703",
+        "station_name": "橋頭區EVOASIS超級充電站（站點1）",
+        "district": "橋頭區",
+        "operator": "EVOASIS",
+        "total_piles": 14,
+        "available_piles": 1,
+        "charging_fee": "每度電 7.5 元"
+    },
+    {
+        "station_id": "EV-KCG-8345",
+        "station_name": "橋頭區iCharging超級充電站（站點2）",
+        "district": "橋頭區",
+        "operator": "iCharging",
+        "total_piles": 11,
+        "available_piles": 5,
+        "charging_fee": "每度電 9.0 元"
+    },
+    {
+        "station_id": "EV-KCG-5209",
+        "station_name": "橋頭區EVOASIS超級充電站（站點3）",
+        "district": "橋頭區",
+        "operator": "EVOASIS",
+        "total_piles": 8,
+        "available_piles": 2,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-3753",
+        "station_name": "橋頭區EVOASIS超級充電站（站點4）",
+        "district": "橋頭區",
+        "operator": "EVOASIS",
+        "total_piles": 18,
+        "available_piles": 10,
+        "charging_fee": "每度電 7.5 元"
+    },
+    {
+        "station_id": "EV-KCG-5998",
+        "station_name": "橋頭區EVOASIS超級充電站（站點5）",
+        "district": "橋頭區",
+        "operator": "EVOASIS",
+        "total_piles": 10,
+        "available_piles": 6,
+        "charging_fee": "每度電 10.5 元"
+    },
+    {
+        "station_id": "EV-KCG-5604",
+        "station_name": "橋頭區iCharging超級充電站（站點6）",
+        "district": "橋頭區",
+        "operator": "iCharging",
+        "total_piles": 12,
+        "available_piles": 0,
+        "charging_fee": "每度電 7.5 元"
+    },
+    {
+        "station_id": "EV-KCG-5769",
+        "station_name": "橋頭區U-POWER超級充電站（站點7）",
+        "district": "橋頭區",
+        "operator": "U-POWER",
+        "total_piles": 4,
+        "available_piles": 4,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-7008",
+        "station_name": "橋頭區EVOASIS超級充電站（站點8）",
+        "district": "橋頭區",
+        "operator": "EVOASIS",
+        "total_piles": 20,
+        "available_piles": 4,
+        "charging_fee": "每度電 9.0 元"
+    },
+    {
+        "station_id": "EV-KCG-5804",
+        "station_name": "橋頭區U-POWER超級充電站（站點9）",
+        "district": "橋頭區",
+        "operator": "U-POWER",
+        "total_piles": 20,
+        "available_piles": 15,
+        "charging_fee": "每度電 8.5 元"
+    },
+    {
+        "station_id": "EV-KCG-5464",
+        "station_name": "橋頭區EValue超級充電站（站點10）",
+        "district": "橋頭區",
+        "operator": "EValue",
+        "total_piles": 23,
+        "available_piles": 11,
+        "charging_fee": "每度電 9.0 元"
+    }
+]
